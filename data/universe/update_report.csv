@@ -1,3 +1,3 @@
 stock_id,name,old_rows,rows,first_date,last_date,adjust_events,policy_events,unlisted_reductions,overlap_days,old_only_days,close_diff_days,close_diff_max,adj_return_diff_max
-0050,元大台灣50,5133,5134,2006-01-02,2026-12-01,32,,,5133,0,0,0.0,0.0
-0051,元大中型100,4972,4973,2006-08-31,2026-12-01,19,,,4972,0,0,0.0,0.0
+0050,元大台灣50,5134,5135,2006-01-02,2026-12-02,32,,,5134,0,0,0.0,0.0
+0051,元大中型100,4973,4974,2006-08-31,2026-12-02,19,,,4973,0,0,0.0,0.0

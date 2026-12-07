@@ -1,2 +1,3 @@
 stock_id,name,old_rows,rows,first_date,last_date,adjust_events,policy_events,unlisted_reductions,overlap_days,old_only_days,close_diff_days,close_diff_max,adj_return_diff_max
-2345,智邦,5141,5142,2006-01-02,2026-12-04,19,,,5141,0,0,0.0,0.0
+0050,元大台灣50,5136,5137,2006-01-02,2026-12-04,32,,,5136,0,0,0.0,0.0
+0051,元大中型100,4975,4976,2006-08-31,2026-12-04,19,,,4975,0,0,0.0,0.0

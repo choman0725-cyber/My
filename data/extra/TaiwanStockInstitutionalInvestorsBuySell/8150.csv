@@ -14634,3 +14634,8 @@ date,stock_id,buy,name,sell
 2026-12-04,8150,0,Foreign_Dealer_Self,0
 2026-12-04,8150,4842619,Foreign_Investor,5564221
 2026-12-04,8150,0,Investment_Trust,0
+2026-12-07,8150,27995,Dealer_Hedging,282165
+2026-12-07,8150,20000,Dealer_self,8000
+2026-12-07,8150,0,Foreign_Dealer_Self,0
+2026-12-07,8150,3524470,Foreign_Investor,3292329
+2026-12-07,8150,0,Investment_Trust,12000

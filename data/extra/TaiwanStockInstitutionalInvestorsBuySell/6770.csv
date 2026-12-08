@@ -6790,3 +6790,8 @@ date,stock_id,buy,name,sell
 2026-12-07,6770,0,Foreign_Dealer_Self,0
 2026-12-07,6770,14517121,Foreign_Investor,16760207
 2026-12-07,6770,12000,Investment_Trust,18000
+2026-12-08,6770,694230,Dealer_Hedging,370577
+2026-12-08,6770,1723000,Dealer_self,922000
+2026-12-08,6770,0,Foreign_Dealer_Self,0
+2026-12-08,6770,18183170,Foreign_Investor,12903528
+2026-12-08,6770,7000,Investment_Trust,0

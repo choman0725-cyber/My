@@ -1,3 +1,2 @@
 stock_id,name,old_rows,rows,first_date,last_date,adjust_events,policy_events,unlisted_reductions,overlap_days,old_only_days,close_diff_days,close_diff_max,adj_return_diff_max
-0050,元大台灣50,5138,5139,2006-01-02,2026-12-08,32,,,5138,0,0,0.0,0.0
-0051,元大中型100,4977,4978,2006-08-31,2026-12-08,19,,,4977,0,0,0.0,0.0
+2330,台積電,5145,5146,2006-01-02,2026-12-10,44,,,5145,0,0,0.0,0.0

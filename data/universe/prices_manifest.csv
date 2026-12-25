@@ -1,6 +1,6 @@
 stock_id,name,source,rows,first_date,last_date,eps_rows,dividend_rows,dividend_result_rows,sha256
-0050,元大台灣50,FinMind TaiwanStockPrice + 自算 adj_close,5150,2006-01-02,2026-12-23,,,,473f951a3723a48dda7f5584ea93b5fe059e70cbabffcae7106234f47a37a2be
-0051,元大中型100,FinMind TaiwanStockPrice + 自算 adj_close,4989,2006-08-31,2026-12-23,,,,3c8da595b5d5b4e87d27c0d323a809453ae6c15f484c4f44ba580acfddaaad9e
+0050,元大台灣50,FinMind TaiwanStockPrice + 自算 adj_close,5151,2006-01-02,2026-12-24,,,,fec75d37ba908951a35cff71d19a11628ca2a2b5157006a9bdf1e3374c03201c
+0051,元大中型100,FinMind TaiwanStockPrice + 自算 adj_close,4990,2006-08-31,2026-12-24,,,,03bd8db25a3f4b0b804a86866a66901ee02a7acea988c4a012f2f2d5b3b3011e
 0052,富邦科技,FinMind TaiwanStockPrice + 自算 adj_close,4833,2006-09-12,2026-10-30,,,,4749a593a1b2ed49745773a71a130dee1baa8c9554e1b3b31eff4f7103f142e7
 0056,元大高股息,FinMind TaiwanStockPrice + 自算 adj_close,4626,2007-12-26,2026-10-30,,,,a3421981a11d94355831557616a098a07ccaf3495d321f6cea354e3b596183d9
 00679B,元大美債20年,FinMind TaiwanStockPrice + 自算 adj_close,2382,2017-01-17,2026-10-30,,,,8239928f4fafa0aa3554724298f4012769b5c42fd0f55dcaeff39e2c02c8ae4b

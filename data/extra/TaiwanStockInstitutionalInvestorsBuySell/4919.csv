@@ -15920,3 +15920,8 @@ date,stock_id,buy,name,sell
 2026-12-30,4919,0,Foreign_Dealer_Self,0
 2026-12-30,4919,2450422,Foreign_Investor,2811964
 2026-12-30,4919,0,Investment_Trust,33000
+2026-12-31,4919,84113,Dealer_Hedging,96405
+2026-12-31,4919,108000,Dealer_self,21000
+2026-12-31,4919,0,Foreign_Dealer_Self,0
+2026-12-31,4919,1776288,Foreign_Investor,1327437
+2026-12-31,4919,0,Investment_Trust,0
